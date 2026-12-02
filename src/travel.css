@@ -20,11 +20,17 @@ h4,
 h5,
 h6,
 p {
-    line-height: 0.8;
+    line-height: 1.2;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    overflow-x: hidden;
 }
 
 .container {
     width: 1148px;
+    max-width: 92%;
     margin: 0 auto;
 }
 
@@ -50,10 +56,10 @@ p {
     font-weight: 400;
     font-family: "Montserrat", sans-serif;
     color: #fff;
-    line-height: 1.3;
+    line-height: 1.4;
 }
 
-/* ======================Nabbar Start Here====================== */
+/* ====================== Navbar Start Here ====================== */
 #navbar {
     padding: 15px 0;
     background-color: white;
@@ -61,6 +67,7 @@ p {
     top: 20px;
     left: 0;
     width: 100%;
+    z-index: 999;
 }
 
 .nav_wrapper {
@@ -74,7 +81,6 @@ p {
 
 .menu {
     width: 60%;
-
 }
 
 .menu ul {
@@ -91,6 +97,13 @@ p {
     line-height: normal;
     text-transform: uppercase;
     font-family: "Montserrat", sans-serif;
+    transition: color 0.2s ease;
+}
+
+.menu ul li a:hover,
+.menu ul li a.active {
+    color: #FF8000;
+    font-weight: 700;
 }
 
 .nav_actions {
@@ -101,7 +114,6 @@ p {
 }
 
 .nav_actions_item {
-    display: inline-block;
     width: 23px;
     height: 23px;
     border-radius: 50%;
@@ -109,7 +121,15 @@ p {
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: all 0.2s ease;
+}
 
+.nav_actions_item:hover {
+    background-color: #036E8A;
+}
+
+.nav_actions_item:hover i {
+    color: #fff;
 }
 
 .nav_actions_item i {
@@ -117,16 +137,15 @@ p {
     font-size: 10px;
 }
 
-/*====================== Nabbar End Here ======================*/
+/* ====================== Navbar End Here ====================== */
 
-/*======================Banner Start Here======================*/
+/* ====================== Banner Start Here ====================== */
 #banner {
-    background: url("./images/Banner.jpeg");
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("/images/Banner.jpeg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    padding: 257px;
-    padding-bottom: 200px;
+    padding: 257px 0 200px 0;
 }
 
 .banner_wrapper {
@@ -156,13 +175,13 @@ p {
 }
 
 .banner_search {
-
     width: 428px;
     height: 60px;
     border: 1px solid #036E8A;
     border-radius: 8px;
     overflow: hidden;
     position: relative;
+    background: #fff;
 }
 
 .banner_search input {
@@ -170,7 +189,7 @@ p {
     height: 100%;
     outline: none;
     border: none;
-    padding-left: 95px;
+    padding-left: 70px;
     padding-right: 20px;
     font-size: 20px;
     font-weight: 400;
@@ -200,6 +219,7 @@ p {
     display: flex;
     align-items: center;
     justify-content: center;
+    cursor: pointer;
 }
 
 .map_circle i {
@@ -207,8 +227,32 @@ p {
     font-size: 27px;
 }
 
-/* ======================Banner End Here======================*/
-/*======================Destinstion Start Here======================*/
+/* ====================== Banner End Here ====================== */
+
+/* ====================== Inner Page Banner ====================== */
+.page_banner {
+    background: linear-gradient(rgba(3, 110, 138, 0.85), rgba(3, 110, 138, 0.85)), url("/images/Banner.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 185px 0 90px 0;
+    text-align: center;
+}
+
+.page_banner h1 {
+    color: #fff;
+    font-size: 62px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.page_banner .peragraph {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* ====================== Destination Start Here ====================== */
 #Destination {
     padding-top: 148px;
     padding-bottom: 90px;
@@ -245,11 +289,9 @@ p {
     width: 100%;
     height: 100%;
     object-fit: cover;
-
 }
 
 .destination_video_icon {
-    display: inline-block;
     position: absolute;
     width: 72px;
     height: 72px;
@@ -261,7 +303,8 @@ p {
     left: 50%;
     top: 50%;
     transform: translate(-50%, -50%);
-
+    border: none;
+    cursor: pointer;
 }
 
 .destination_video_icon i {
@@ -289,13 +332,21 @@ p {
     line-height: normal;
     font-family: "Montserrat", sans-serif;
     border-radius: 15px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
 }
 
 .location_price .location {
     position: relative;
+    color: #036E8A;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: normal;
+    font-family: "Montserrat", sans-serif;
 }
 
-.location_price .location ::after {
+.location_price .location::after {
     position: absolute;
     content: "";
     top: 10px;
@@ -305,20 +356,11 @@ p {
     background: #FF8000;
 }
 
-.location_price .location {
-    color: #036E8A;
-    font-size: 30px;
-    font-weight: 700;
-    line-height: normal;
-    font-family: "Montserrat", sans-serif;
-}
-
 .star_wrapper {
     display: flex;
     gap: 15px;
     align-items: center;
     margin-top: 14px;
-
 }
 
 .star_wrapper i {
@@ -347,9 +389,9 @@ p {
     font-family: "Montserrat", sans-serif;
 }
 
-/*======================Destinstion End Here======================  */
+/* ====================== Destination End Here ====================== */
 
-/* ======================package Start Here====================== */
+/* ====================== Package Start Here ====================== */
 .section_all {
     display: flex;
     gap: 50px;
@@ -374,12 +416,13 @@ p {
 
 .all-package {
     display: flex;
-    gap: 50px;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 .package_wrapper {
     margin-top: 90px;
-
 }
 
 .package_item {
@@ -394,37 +437,27 @@ p {
     position: relative;
     transition: all linear 0.3s;
     cursor: pointer;
+    text-align: left;
 }
 
 .package_item_inner:hover {
     border: 2px solid #FF8000;
-    transition: all linear 0.3s;
 }
 
-.package_item_inner:hover .sec_title {
-    color: #FF8000;
-    transition: all linear 0.3s;
-}
-
-.package_item_inner:hover h5 {
-    color: #FF8000;
-    transition: all linear 0.3s;
-}
-
+.package_item_inner:hover .sec_title,
+.package_item_inner:hover h5,
 .package_item_inner:hover .icon {
     color: #FF8000;
-    transition: all linear 0.3s;
 }
 
 .package_item_inner:hover .package_btn {
     color: white;
     background-color: #FF8000;
-    transition: all linear 0.3s;
 }
-
 
 .package_item_inner .sec_title {
     font-size: 40px;
+    text-align: left;
 }
 
 .package_item_inner .price {
@@ -441,7 +474,7 @@ p {
 }
 
 .package_item_inner ul {
-    margin-top: 40px;
+    margin-top: 30px;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -466,7 +499,7 @@ p {
 }
 
 .fa-circle-check.disable {
-    opacity: 0.5;
+    opacity: 0.4;
 }
 
 .package_btn {
@@ -485,6 +518,9 @@ p {
     transform: translate(-50%, 50%);
     width: 200px;
     bottom: 0;
+    text-align: center;
+    border: none;
+    cursor: pointer;
 }
 
 .trial {
@@ -494,13 +530,9 @@ p {
     font-family: "Montserrat", sans-serif;
 }
 
-.package:last-child::before {
-    color: #FF8000;
-}
+/* ====================== Package End Here ====================== */
 
-/* ======================package End Here====================== */
-
-/* ======================Destinstion2 Start Here====================== */
+/* ====================== Destination2 Start Here ====================== */
 #destination2 {
     padding: 70px 0;
     background: #036E8A;
@@ -512,18 +544,23 @@ p {
     justify-content: space-between;
     position: relative;
     z-index: 55;
-
 }
 
 .destination2_img {
     width: 508px;
     height: 523px;
     border-radius: 30px;
+    overflow: hidden;
+}
+
+.destination2_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .destination2_detalis {
     width: 566px;
-
 }
 
 .destination2_detalis .sec_subtitle {
@@ -537,7 +574,7 @@ p {
 
 .destination2_detalis .peragraph {
     color: #fff;
-    margin-top: 30px 0;
+    margin-top: 30px;
 }
 
 .destination2shape {
@@ -551,11 +588,11 @@ p {
     bottom: -35px;
 }
 
-/* ======================Destinstion2 End Here======================  */
+/* ====================== Destination2 End Here ====================== */
 
-/* ======================Gallary Start Here====================== */
+/* ====================== Gallery Start Here ====================== */
 #gallary {
-    margin: 50px 0;
+    margin: 70px 0;
 }
 
 .gal_title .sec_title {
@@ -587,21 +624,21 @@ p {
     height: 407px;
     margin-bottom: 16px;
     overflow: hidden;
-
     position: relative;
+    border-radius: 12px;
 }
 
 #gallary .gallary-item .text-wrapper {
     position: absolute;
     bottom: 40px;
     left: 30px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
 #gallary .gallary-item .text-wrapper h2 {
     color: white;
     font-family: "Montserrat", sans-serif;
     line-height: 30.48px;
-
 }
 
 #gallary .gallary-item .text-wrapper h4 {
@@ -615,8 +652,8 @@ p {
     height: 266px;
     margin-bottom: 16px;
     overflow: hidden;
-
     position: relative;
+    border-radius: 12px;
 }
 
 #gallary .gallary-item img {
@@ -625,17 +662,16 @@ p {
     object-fit: cover;
 }
 
-/* ======================Gallary End Here====================== */
+/* ====================== Gallery End Here ====================== */
 
-/* ======================Counter Start Here======================  */
+/* ====================== Counter Start Here ====================== */
 #counter {
     padding: 90px 0 120px 0;
-    background-image: url(./CSS/SVG/counter.svg);
+    background-image: url("/CSS/SVG/counter.svg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     position: relative;
-    /* z-index: ; */
 }
 
 .counter_wrapper {
@@ -664,9 +700,9 @@ p {
     font-family: "Montserrat", sans-serif;
 }
 
-/* ======================Counter End Here======================  */
+/* ====================== Counter End Here ====================== */
 
-/* ======================Newsletter Start Here====================== */
+/* ====================== Newsletter Start Here ====================== */
 #newletter {
     padding: 100px 0 130px 0;
     position: relative;
@@ -683,8 +719,13 @@ p {
     width: 275px;
     height: 240px;
     overflow: hidden;
-    /* background-color: red; */
     border-radius: 25px;
+}
+
+.newsletter_gal_item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .newsletter_gal_item:last-child {
@@ -699,14 +740,18 @@ p {
 .newsletter_box_img {
     width: 514px;
     height: 432px;
-    /* background-color: red; */
     border-radius: 25px;
     overflow: hidden;
 }
 
+.newsletter_box_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .newsletter_box_form {
     width: 566px;
-
 }
 
 .newsletter_box_form .sec_subtitle {
@@ -724,7 +769,6 @@ p {
 
 .newsletter_form .form_group {
     position: relative;
-
 }
 
 .newsletter_form .form_group i {
@@ -734,7 +778,6 @@ p {
     transform: translate(80%, -50%);
     color: #036E8A;
     font-size: 30px;
-
 }
 
 .newsletter_form .form_group input {
@@ -762,12 +805,20 @@ p {
     font-weight: 700;
     line-height: normal;
     width: 208px;
+    border: none;
+    cursor: pointer;
 }
 
-/* ======================Newsletter End Here======================  */
+.newsletter_success {
+    margin-top: 16px;
+    color: #036E8A;
+    font-weight: 600;
+    font-size: 16px;
+}
 
+/* ====================== Newsletter End Here ====================== */
 
-/* ======================Brand start Here======================  */
+/* ====================== Brand Start Here ====================== */
 #brand {
     padding-bottom: 120px;
     position: relative;
@@ -784,9 +835,6 @@ p {
 }
 
 .brand_item {
-    /* width: 20%; */
-    /* height: 100px; */
-    /* background-color: red; */
     position: relative;
 }
 
@@ -806,11 +854,11 @@ p {
     background: transparent;
 }
 
-/* ======================Brand End Here======================  */
+/* ====================== Brand End Here ====================== */
 
-/* ======================Review start Here======================  */
+/* ====================== Review Start Here ====================== */
 #review {
-    padding: 155px;
+    padding: 100px 0 155px 0;
 }
 
 .review_heading .sec_title {
@@ -840,16 +888,13 @@ p {
     background: #fff;
     border-radius: 20px;
     padding: 40px 59px;
-    -webkit-box-shadow: -1px -1px 17px -3px rgba(0, 0, 0, 0.75);
-    -moz-box-shadow: -1px -1px 17px -3px rgba(0, 0, 0, 0.75);
-    box-shadow: -1px -1px 17px -3px rgba(0, 0, 0, 0.75);
+    box-shadow: -1px -1px 17px -3px rgba(0, 0, 0, 0.25);
     transition: all linear 0.3s;
 }
 
 .review_img {
     width: 113px;
     height: 113px;
-    background-color: rebeccapurple;
     border: 1px solid #707070;
     border-radius: 50%;
     overflow: hidden;
@@ -904,17 +949,10 @@ p {
     background-color: #FF8000;
 }
 
-.review_item:nth-child(odd):hover .review_details h4,
-.review_item:nth-child(odd):hover .review_details h5,
-.review_item:nth-child(odd):hover .review_details .review_rating,
-.review_item:nth-child(odd):hover .review_details .review_details .peragraph {
-    color: #fff;
-}
-
-.review_item:nth-child(even):hover .review_details h4,
-.review_item:nth-child(even):hover .review_details h5,
-.review_item:nth-child(even):hover .review_details .review_rating,
-.review_item:nth-child(even):hover .review_details .review_details .peragraph {
+.review_item:hover .review_details h4,
+.review_item:hover .review_details h5,
+.review_item:hover .review_details .review_rating,
+.review_item:hover .review_details .peragraph {
     color: #fff;
 }
 
@@ -934,9 +972,9 @@ p {
     z-index: 555;
 }
 
-/* ======================Review End Here======================  */
+/* ====================== Review End Here ====================== */
 
-/* ======================Massages us start Here======================  */
+/* ====================== Message Us Start Here ====================== */
 #msg {
     padding-bottom: 120px;
 }
@@ -946,6 +984,7 @@ p {
     background-color: #036E8A;
     padding: 85px;
     border-radius: 50px;
+    overflow: hidden;
 }
 
 .msg_wrapper {
@@ -1002,7 +1041,8 @@ p {
     text-align: center;
 }
 
-.msg_btn button {
+.msg_btn button,
+.msg_btn a {
     background-color: #FF8000;
     padding: 21px 67px;
     font-size: 30px;
@@ -1012,6 +1052,8 @@ p {
     text-transform: capitalize;
     border: none;
     border-radius: 16px;
+    display: inline-block;
+    cursor: pointer;
 }
 
 .msg_image {
@@ -1021,11 +1063,12 @@ p {
     transform: translate(-50%, -50%);
 }
 
-/* ======================Massages us End Here======================  */
+/* ====================== Message Us End Here ====================== */
 
-/* ====================== footer start Here======================  */
-Footer .container {
+/* ====================== Footer Start Here ====================== */
+footer .container {
     display: flex;
+    justify-content: space-between;
 }
 
 .footer_title {
@@ -1036,7 +1079,6 @@ Footer .container {
     font-family: "Montserrat", sans-serif;
     position: relative;
     margin-bottom: 70px;
-
 }
 
 .footer_title::after {
@@ -1069,32 +1111,27 @@ Footer .container {
     font-family: "Montserrat", sans-serif;
 }
 
+.footer_link li a:hover {
+    color: #FF8000;
+}
 
 .copyright {
     background-color: #FF8000;
     padding: 42px 0;
 }
 
-.footer_social {
-    background-color: red;
-    width: 200px;
-}
-
 .copyright_wrapper {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    /* margin: 0 150px; */
 }
 
-
 footer .peragraph {
-    font-family: Montserrat;
+    font-family: "Montserrat", sans-serif;
     font-size: 16px;
     font-weight: 400;
     line-height: 24.38px;
     text-align: left;
-
 }
 
 .footer_actions {
@@ -1104,7 +1141,6 @@ footer .peragraph {
 }
 
 .footer_actions_item {
-    display: inline-block;
     width: 23px;
     height: 23px;
     border-radius: 50%;
@@ -1112,7 +1148,6 @@ footer .peragraph {
     display: flex;
     align-items: center;
     justify-content: center;
-
 }
 
 .footer_actions_item i {
@@ -1120,4 +1155,329 @@ footer .peragraph {
     font-size: 10px;
 }
 
-/* ====================== footer End Here======================  */
+/* ====================== Footer End Here ====================== */
+
+/* ====================== New Pages Styles ====================== */
+.page_section {
+    padding: 90px 0;
+}
+
+.filter_bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+}
+
+.filter_buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.filter_btn {
+    padding: 10px 24px;
+    border: 2px solid #036E8A;
+    border-radius: 10px;
+    background: #fff;
+    color: #036E8A;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter_btn.active,
+.filter_btn:hover {
+    background: #FF8000;
+    border-color: #FF8000;
+    color: #fff;
+}
+
+.search_input_box {
+    position: relative;
+    width: 300px;
+}
+
+.search_input_box input {
+    width: 100%;
+    padding: 12px 18px 12px 44px;
+    border: 2px solid #036E8A;
+    border-radius: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    color: #036E8A;
+    outline: none;
+}
+
+.search_input_box i {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #036E8A;
+}
+
+.card_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.travel_card {
+    border: 2px solid #036E8A;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.travel_card:hover {
+    transform: translateY(-5px);
+    border-color: #FF8000;
+}
+
+.travel_card_img {
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+}
+
+.travel_card_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.travel_badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: #FF8000;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.travel_card_body {
+    padding: 24px;
+}
+
+.travel_card_body h3 {
+    color: #036E8A;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.travel_card_body p {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.travel_card_footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.travel_price {
+    color: #036E8A;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.small_btn {
+    padding: 10px 22px;
+    background: #036E8A;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.small_btn:hover {
+    background: #FF8000;
+}
+
+.notice_banner {
+    background: #e6f4f8;
+    border: 2px solid #036E8A;
+    color: #036E8A;
+    padding: 18px 24px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+/* Blog Read More Box */
+.blog_meta {
+    display: flex;
+    gap: 16px;
+    font-size: 13px;
+    color: #707070;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.blog_full_text {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px dashed #036E8A;
+    color: #262525;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* About Page Values */
+.values_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.value_card {
+    border: 2px solid #036E8A;
+    border-radius: 15px;
+    padding: 36px 28px;
+    text-align: center;
+}
+
+.value_card i {
+    font-size: 42px;
+    color: #FF8000;
+    margin-bottom: 18px;
+}
+
+.value_card h3 {
+    color: #036E8A;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.value_card p {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Contact Page */
+.contact_wrapper {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.contact_info {
+    width: 42%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact_info_card {
+    border: 2px solid #036E8A;
+    border-radius: 15px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.contact_info_icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #FF8000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.contact_info_card h4 {
+    color: #036E8A;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.contact_info_card p {
+    color: #333;
+    font-size: 15px;
+}
+
+.contact_form_box {
+    width: 58%;
+    border: 2px solid #036E8A;
+    border-radius: 18px;
+    padding: 40px;
+}
+
+.contact_form_box h2 {
+    color: #036E8A;
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.contact_field {
+    margin-bottom: 20px;
+}
+
+.contact_field label {
+    display: block;
+    color: #036E8A;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.contact_field input,
+.contact_field textarea,
+.contact_field select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #036E8A;
+    border-radius: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    color: #262525;
+    outline: none;
+}
+
+.contact_field textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contact_submit_btn {
+    background: #FF8000;
+    color: #fff;
+    padding: 16px 38px;
+    border: none;
+    border-radius: 12px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+}
